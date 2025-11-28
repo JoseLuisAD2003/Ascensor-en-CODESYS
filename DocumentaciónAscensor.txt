@@ -1,0 +1,21 @@
+Las especificaciones que he decidido seguir a la hora de programar el ascensor han sido
+las siguientes:
+- Se podrán usar ambos ascensores.
+- Se podrá llamar a los ascensores desde cualquiera de las 4 plantas.
+- Los botones de llamada de dentro de los ascensores sí tendrán memoria y el ascensor acudirá 
+  a las llamadas en el orden en el que se pulsen los botones.
+- La botonera exterior no tendrá memoria y solo será atendida cuando al menos 1 de los dos 
+  ascensores esté disponible. En el caso de que ambos ascensores estén disponibles, siempre 
+  será el ascensor izquierdo el que acuda a la llamada.
+- Se ha añadido un sistema de puertas el cual funciona de la siguiente forma: cada vez que el ascensor 
+  llegue a una planta abrirá la puerta y esta permanecerá abierta durante 4 segundos, una vez la puerta
+  se haya cerrado el ascensor volverá a quedar libre.
+- Si alguien está dentro del ascensor y quiere abrir la puerta sin cambiar de planta, solo
+  debe pulsar el botón de la planta en la que se encuentra.
+- Se ha creado un botón de emergencia "E" para cada ascensor el cual hará que el ascensor baje a la 
+  primera planta y abra la puerta y la deje abierta. Si el ascensor se encontraba abriendo o cerrando
+  la puerta, terminará de hacerlo y entonces viajará a la primera planta. Para que todo vuelva a funcionar
+  se deberá pulsar el botón "Rearme" el cual cerrará la puerta del ascensor y permitirá que vuelva a 
+  funcionar con normalidad.
+- Las luces de Emergencia se encenderán tanto dentro como fuera del ascensor y no se apagarán hasta que
+  se haya pulsado el botón de "Rearme".
